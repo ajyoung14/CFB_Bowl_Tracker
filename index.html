@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bowl Pick'em 2026–27</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="kicker">Pick'em research</p>
+      <h1>Bowl Season 2026–27</h1>
+      <p class="updated" id="updated">Loading…</p>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="wrap toolbar-inner">
+      <div class="seg" role="tablist" aria-label="Filter games">
+        <button data-filter="all" class="on" role="tab" aria-selected="true">All</button>
+        <button data-filter="upcoming" role="tab" aria-selected="false">Upcoming</button>
+        <button data-filter="cfp" role="tab" aria-selected="false">CFP only</button>
+        <button data-filter="edge" role="tab" aria-selected="false">Edge board</button>
+      </div>
+      <input id="search" type="search" placeholder="Search team or bowl" autocomplete="off" aria-label="Search by team or bowl">
+      <button id="copy" class="copy">Copy my picks <span id="pickcount"></span></button>
+    </div>
+  </div>
+
+  <main class="wrap" id="games" aria-live="polite"></main>
+
+  <div id="copybox" class="copybox" hidden>
+    <div class="copybox-inner">
+      <p>Couldn't copy automatically. Select the text below and copy it:</p>
+      <textarea id="copytext" rows="12" readonly></textarea>
+      <button id="copyclose">Close</button>
+    </div>
+  </div>
+
+  <footer class="wrap foot">
+    Stats from ESPN's public data. Ranks are among all FBS teams. Key factors researched from news reports; each bullet links its source. "—" means ESPN doesn't provide that number.
+  </footer>
+  <script src="app.js?v=3"></script>
+</body>
+</html>

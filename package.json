@@ -1,0 +1,10 @@
+{
+  "name": "bowl-pickem",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "refresh:force": "node scripts/refresh.mjs --force",
+    "serve": "python3 scripts/serve.py 8080"
+  }
+}
